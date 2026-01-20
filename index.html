@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Birthday Vijju 🤍</title>
+
+<!-- PREMIUM GOOGLE FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --glass: rgba(255,255,255,0.08);
+  --border: rgba(255,255,255,0.18);
+  --blur: blur(18px);
+  --gold: linear-gradient(135deg,#d4af37,#f6e27a);
+}
+
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{
+  font-family:'Inter',sans-serif;
+  background:#02030a;
+  color:#fff;
+  scroll-behavior:smooth;
+  overflow-x:hidden;
+}
+
+/* PASSWORD GATE */
+#gate{
+  position:fixed;
+  inset:0;
+  background:#02030a;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:9999;
+}
+#gateBox{
+  background:var(--glass);
+  backdrop-filter:var(--blur);
+  border:1px solid var(--border);
+  padding:30px;
+  border-radius:18px;
+  text-align:center;
+}
+#gate input{
+  background:transparent;
+  border:1px solid var(--border);
+  color:#fff;
+  padding:10px 14px;
+  border-radius:10px;
+  outline:none;
+  margin-top:12px;
+}
+
+/* HERO */
+section{padding:100px 6vw;position:relative}
+#hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  text-align:center;
+}
+#moon{
+  width:180px;height:180px;
+  border-radius:50%;
+  margin:0 auto 30px;
+  background:radial-gradient(circle at 30% 30%,#fff,#bbb,#777);
+  box-shadow:0 0 60px rgba(255,255,255,.4);
+}
+h1{
+  font-family:'Playfair Display',serif;
+  font-size:3rem;
+}
+.subtitle{
+  opacity:.85;
+  margin-top:14px;
+}
+
+/* JOURNEY */
+.cards{
+  display:flex;
+  gap:30px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+.card{
+  width:280px;
+  height:360px;
+  perspective:1200px;
+}
+.inner{
+  width:100%;
+  height:100%;
+  transition:transform 1s ease;
+  transform-style:preserve-3d;
+}
+.card.active .inner{transform:rotateY(180deg)}
+.face{
+  position:absolute;
+  inset:0;
+  backface-visibility:hidden;
+  border-radius:20px;
+}
+.back{
+  background:linear-gradient(135deg,#4b0f1f,#8a1c3d);
+  border:1px solid rgba(255,215,150,.6);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:'Playfair Display',serif;
+  opacity:.85;
+}
+.front{
+  transform:rotateY(180deg);
+  background:var(--glass);
+  backdrop-filter:var(--blur);
+  border:1px solid var(--border);
+  padding:20px;
+  line-height:1.6;
+}
+
+/* GAME */
+#gameBox{
+  text-align:center;
+  margin-top:40px;
+}
+
+/* PROMISE */
+#promise{
+  text-align:center;
+  opacity:.9;
+}
+
+/* COUNTDOWN */
+.countdown{
+  display:flex;
+  gap:16px;
+  justify-content:center;
+  font-size:1.2rem;
+}
+
+/* GALLERY */
+.gallery{
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+}
+.gallery img{
+  width:300px;
+  border-radius:16px;
+  scroll-snap-align:center;
+}
+
+/* CAKE */
+#cake{
+  width:180px;height:180px;
+  margin:0 auto;
+  background:linear-gradient(#ffb6c1,#ff69b4);
+  border-radius:20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* STAR */
+#starsky{
+  min-height:300px;
+  background:#000;
+  cursor:pointer;
+  position:relative;
+}
+
+/* LAST */
+#last{
+  text-align:center;
+  opacity:.85;
+}
+
+/* SECOND VISIT */
+#secondVisit{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  font-size:.85rem;
+  opacity:.3;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD -->
+<div id="gate">
+  <div id="gateBox">
+    <div>Enter Password</div>
+    <input id="pass" type="password" />
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div id="moon"></div>
+  <h1>Happy Birthday Vijjuluuuuu 🎀🤍</h1>
+  <div class="subtitle">You are my moon in every dark night 🙂🌙✨</div>
+</section>
+
+<!-- JOURNEY -->
+<section>
+  <h2>in this journey ✨</h2>
+  <div class="cards">
+    <div class="card" onclick="flip(this)">
+      <div class="inner">
+        <div class="face back">Tap to relive this moment</div>
+        <div class="face front">
+aa days lo spend vesey vibe excellent level maa...
+Chances gani untey definitely previous days ki velli
+malli nitho spend chesey time malli chestha 🫠🙃
+Ee sari mistakes correct chesukunta...
+But reality lo avvadhu 🫠
+kani perledhu ley fullfill cheyadaniki
+Na vijjuluuuuuuu undhi ga ❤️🙃✨🎀
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="flip(this)">
+      <div class="inner">
+        <div class="face back">Tap to relive this moment</div>
+        <div class="face front">
+small example to describe your value ❤️🙃
+andaru niku against ga undi
+nv wrong ani cheppina kuda
+sollu dialogues kottanu...
+kani ni side nunchi ni kosam
+always stand tesukoni
+nv right ani prove cheyadaniki
+na 100% efforts pedatha maa 🙂
+because you are my always
+one and only first priority ❤️🩷🎀
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="flip(this)">
+      <div class="inner">
+        <div class="face back">Tap to relive this moment</div>
+        <div class="face front">
+offcourse ee day niku chala special
+because ma picchi puttindhi kabbatti 😁
+every year cheppali anukunna
+kani konchem konchem ayindhi
+ee year matram happy ga chepthunna…
+Happy Birthday Dear Vijju ❤️🙃
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section id="promise">
+  <h2>A Hidden Promise</h2>
+  <p>“Time maarina… Finally I love you Vijju ❤️”</p>
+</section>
+
+<!-- COUNTDOWN -->
+<section>
+  <h2>Countdown</h2>
+  <div class="countdown" id="cd"></div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <h2>Captured Magic</h2>
+  <div class="gallery">
+    <img src="https://picsum.photos/400/300?1">
+    <img src="https://picsum.photos/400/300?2">
+    <img src="https://picsum.photos/400/300?3">
+  </div>
+</section>
+
+<!-- CAKE -->
+<section>
+  <h2>Make a Wish, Vijju</h2>
+  <div id="cake">🎂</div>
+</section>
+
+<!-- STAR -->
+<section id="starsky" onclick="addStar(event)">
+</section>
+
+<!-- LAST -->
+<section id="last">
+  <h2>If you are here now… what would you do?</h2>
+  <button onclick="alert('That smile is enough for me. I don’t need anything else.')">Smile</button>
+  <button onclick="alert('I still understand you. You don’t have to say anything.')">Say nothing</button>
+  <p style="margin-top:20px">I’m here.</p>
+</section>
+
+<div id="secondVisit" hidden>…em pichi malli chusthunav 🙃🤍…</div>
+
+<script>
+/* PASSWORD */
+const pass="17-08-2026";
+document.getElementById("pass").addEventListener("keydown",e=>{
+  if(e.key==="Enter"){
+    if(e.target.value===pass){
+      document.getElementById("gate").style.display="none";
+      if(localStorage.visited){
+        document.getElementById("secondVisit").hidden=false;
+        setTimeout(()=>secondVisit.hidden=true,2500)
+      }
+      localStorage.visited=true;
+    }else{
+      location.reload();
+    }
+  }
+});
+
+/* CARD */
+function flip(el){
+  document.querySelectorAll('.card').forEach(c=>c.classList.remove('active'));
+  el.classList.add('active');
+}
+
+/* COUNTDOWN */
+const target=new Date("2026-02-22");
+setInterval(()=>{
+  const d=target-new Date();
+  document.getElementById("cd").innerText=
+    Math.floor(d/86400000)+" Days";
+},1000);
+
+/* STARS */
+function addStar(e){
+  const s=document.createElement("div");
+  s.style.position="absolute";
+  s.style.left=e.offsetX+"px";
+  s.style.top=e.offsetY+"px";
+  s.innerText="★ Vijju";
+  s.style.fontSize="12px";
+  document.getElementById("starsky").appendChild(s);
+}
+</script>
+
+</body>
+</html>
